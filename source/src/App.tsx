@@ -208,6 +208,10 @@ function Hero(): JSX.Element {
       <div className="obj">
         <div className="pool" />
         <div className="contour" />
+        <div className="cast" />
+        <div className="shadow" aria-hidden="true">
+          <Siphon />
+        </div>
         <Siphon />
         <div className="curve">
           <span>Roast profile 04</span>
